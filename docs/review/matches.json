@@ -1,0 +1,102 @@
+{
+  "chromium": [
+    {
+      "name": "Kaien",
+      "rival": "Sumi",
+      "outcome": "Victory",
+      "fired": true,
+      "skilled": true,
+      "damaged": true
+    },
+    {
+      "name": "Sumi",
+      "rival": "Daigo",
+      "outcome": "Victory",
+      "fired": true,
+      "skilled": true,
+      "damaged": true
+    },
+    {
+      "name": "Daigo",
+      "rival": "Nagi",
+      "outcome": "Victory",
+      "fired": true,
+      "skilled": true,
+      "damaged": true
+    },
+    {
+      "name": "Nagi",
+      "rival": "Raito",
+      "outcome": "Victory",
+      "fired": true,
+      "skilled": true,
+      "damaged": true
+    },
+    {
+      "name": "Raito",
+      "rival": "Ayame",
+      "outcome": "Victory",
+      "fired": true,
+      "skilled": true,
+      "damaged": true
+    },
+    {
+      "name": "Ayame",
+      "rival": "Kaien",
+      "outcome": "Victory",
+      "fired": true,
+      "skilled": true,
+      "damaged": true
+    }
+  ],
+  "webkit": [
+    {
+      "name": "Kaien",
+      "rival": "Sumi",
+      "outcome": "Victory",
+      "fired": true,
+      "skilled": true,
+      "damaged": true
+    },
+    {
+      "name": "Sumi",
+      "rival": "Daigo",
+      "outcome": "Victory",
+      "fired": true,
+      "skilled": true,
+      "damaged": true
+    },
+    {
+      "name": "Daigo",
+      "rival": "Nagi",
+      "outcome": "Victory",
+      "fired": true,
+      "skilled": true,
+      "damaged": true
+    },
+    {
+      "name": "Nagi",
+      "rival": "Raito",
+      "outcome": "Victory",
+      "fired": true,
+      "skilled": true,
+      "damaged": true
+    },
+    {
+      "name": "Raito",
+      "rival": "Ayame",
+      "outcome": "Victory",
+      "fired": true,
+      "skilled": true,
+      "damaged": true
+    },
+    {
+      "name": "Ayame",
+      "rival": "Kaien",
+      "outcome": "Victory",
+      "fired": true,
+      "skilled": true,
+      "damaged": true
+    }
+  ]
+}

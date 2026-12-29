@@ -1,0 +1,5 @@
+- [x] Combat and CPU in src/combat.js tested with Node
+- [x] Six animated combat rigs and 3D arena, inspected in browser
+- [x] Touch, keyboard, sound and SDK in game shell, tested offline and in package
+- [x] Play through each character and check all interface states at different sizes
+- [x] Verify deliverables and process cleanup

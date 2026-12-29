@@ -1,0 +1,426 @@
+/* One thumb steers, the other reaches a staggered bank of four actions.
+   Size both from the safe viewport, including touch-enabled laptops. */
+.touch .matrix kbd,
+.touch .compass,
+.touch .coach kbd {
+  display: none;
+}
+.live.solo {
+  --pad: clamp(8px, 3.5cqmin, 34px);
+}
+.live.solo {
+  --u: min(17.9cqh, 9.25cqw, 106px);
+  --stick: min(2.12 * var(--u), 226px);
+}
+.xl .live.solo {
+  --u: min(19.7cqh, 10.5cqw, 124px);
+}
+.live.solo .pad {
+  left: 3%;
+  right: 2.6%;
+}
+.live.solo .stick {
+  margin: 0 0 calc(0.19 * var(--u));
+}
+.live .matrix {
+  display: block;
+  width: calc(2.46 * var(--u));
+  height: calc(2.48 * var(--u));
+}
+.live .matrix button {
+  position: absolute;
+  left: calc(var(--x) * var(--u));
+  bottom: calc(var(--y) * var(--u));
+}
+.live [data-action='light'] {
+  --x: 1.15;
+  --y: 0.12;
+  --size: 1.31;
+}
+.live [data-action='kick'] {
+  --x: 0;
+  --y: 0;
+  --size: 1.045;
+}
+.live [data-action='skill'] {
+  --x: 0.03;
+  --y: 1.16;
+  --size: 1.02;
+}
+.live [data-action='star'] {
+  --x: 1.4;
+  --y: 1.55;
+  --size: 0.93;
+}
+.live .row {
+  align-items: center;
+  gap: 0.22em;
+}
+.row strong {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.row i:not([hidden]) {
+  display: inline-flex;
+  align-items: center;
+  line-height: 1;
+  font-style: normal;
+}
+.row i svg {
+  height: 0.94em;
+  width: 0.94em;
+}
+.row .ward {
+  color: #86dcff;
+}
+.row .parry {
+  color: #fff7bc;
+  filter: drop-shadow(0 0 3px #68f4ff);
+}
+.row .charge {
+  color: #ffcc6d;
+  font-size: 0.95em;
+  margin-inline: 0.26em;
+}
+.row .charge b {
+  font-weight: normal;
+  font-size: 0.88em;
+}
+.row .charge.ready {
+  color: #fff6b0;
+  filter: drop-shadow(0 0 3px #ffa422);
+}
+.row .charge.spent {
+  color: #adb5c0;
+}
+.touch .clock .square {
+  width: clamp(40px, 7.1cqmin, 58px);
+  font-size: clamp(20px, 3cqmin, 26px);
+}
+.live .hud {
+  top: clamp(5px, 1.3cqh, 14px);
+}
+.live .matrix button {
+  --d: calc(var(--u) * var(--size, 1));
+  --rim: #f2dfbdc7;
+  --glyph: #fff4dc;
+  --glint: #6f728480;
+  width: var(--d);
+  height: var(--d);
+  border: clamp(1.5px, calc(0.026 * var(--d)), 3px) solid var(--rim);
+  border-radius: 50%;
+  background: radial-gradient(ellipse 86% 79% at 40% 0%, var(--glint), transparent 95%), #0b1126dd;
+  box-shadow:
+    0 0 0 1px #070b16c7,
+    0 3px 6px #0308198f,
+    inset 0 0 0 2px #090e21ac,
+    inset 0 0 0 3px #f5f1ff22;
+  font: clamp(10px, calc(0.19 * var(--d)), 17px)/1 Caps;
+  letter-spacing: 0.025em;
+  color: var(--paper);
+  gap: 0;
+  text-shadow: 0 1px 2px #090817;
+  touch-action: none;
+}
+.live .matrix button:active {
+  filter: none;
+}
+.live .matrix button svg {
+  width: 49%;
+  height: 49%;
+  margin: 0 0 3%;
+  filter: drop-shadow(0 1px 1px #0710209c);
+  color: var(--glyph);
+}
+.live .matrix :is(button[data-action='light'], button[data-action='kick']) {
+  --glint: #864341bf;
+  --rim: var(--tint);
+  --glyph: #ffe7c9;
+}
+.live .matrix button[data-action='light'] {
+  --glyph: #fff3ca;
+  --rim: #ffda7c;
+  background: linear-gradient(145deg, #ad422ef5, #5c1823ee 70%);
+  box-shadow:
+    0 0 0 2px #170f1d9e,
+    0 3px 9px #070b2480,
+    inset 0 0 0 2px #1a0d2280,
+    inset 0 0 0 3px #ffe9bf55;
+}
+.live .matrix button[data-action='light'] svg {
+  width: 54%;
+  height: 54%;
+  margin-bottom: 1%;
+}
+
+.live .matrix button[data-action='skill'] {
+  --ring: #6fe6ff;
+}
+
+.live .matrix button[data-action='star'] {
+  --ring: #8ce7ff;
+}
+.live .matrix button.dim svg {
+  opacity: 0;
+}
+.live .matrix button.dim {
+  --rim: #c3cee377;
+  --glint: #30394c89;
+}
+.live .matrix button b {
+  top: 13%;
+  font-size: calc(var(--d) * 0.4);
+  font-weight: normal;
+}
+.live .matrix button[data-action='skill'] b {
+  top: 18%;
+  font-size: calc(var(--d) * 0.282);
+}
+.live .matrix button.ready {
+  color: var(--ring);
+  --glyph: var(--ring);
+  --rim: var(--ring);
+  --glint: #6d5742a1;
+  box-shadow:
+    0 0 10px #ffcc6077,
+    inset 0 0 12px #ffbe4052;
+}
+.live .matrix button.ready:not(.ultimate)[data-action='skill'] {
+  --glint: #114f78e6;
+  animation: none;
+  box-shadow:
+    0 0 8px #3ddcff60,
+    inset 0 0 9px #50f4ff5c;
+}
+.live .matrix button.in-range:not(.pressed) {
+  background: linear-gradient(#1d6657, #103433);
+  --glyph: #adffe1;
+  --rim: #6bffcc;
+  color: #bdffdb;
+  box-shadow:
+    0 0 10px #33e6a35e,
+    inset 0 0 0 2px #061820a8;
+}
+.live .stick.recovering .knob::after,
+.live .matrix button:is(.dim, .holding)::before {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  pointer-events: none;
+  background: conic-gradient(var(--ring) var(--fill, 0%), transparent 0);
+  -webkit-mask: radial-gradient(closest-side, transparent calc(100% - 3px), black calc(100% - 2px));
+  mask: radial-gradient(closest-side, transparent calc(100% - 3px), black calc(100% - 2px));
+}
+.live .stick.recovering .knob::after {
+  --ring: #8be5ff;
+  inset: -5px;
+}
+.live .matrix button.ultimate.ready svg + svg {
+  filter: drop-shadow(0 0 4px #83ecff);
+}
+.live .matrix button.ultimate.ready span {
+  color: #9cf8ff;
+}
+.live .technique.power:not([hidden]) {
+  border-color: var(--gold);
+  background: linear-gradient(100deg, #35182bf5, #291731ee);
+  box-shadow: 0 1px 5px #ed991555;
+}
+.live .technique.power span:not(:empty) {
+  color: #fff0bf;
+  font-size: 1em;
+}
+/* Leave a brief halo outside the finger, even for taps shorter than one frame. */
+.live .matrix button::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  outline: 2px solid #ffe59e;
+  outline-offset: 4px;
+  opacity: 0;
+  pointer-events: none;
+  box-shadow: 0 0 10px 4px #ffe996;
+}
+.touch:not(.reduced) .matrix button::after {
+  transition: opacity 0.19s ease-out;
+}
+.live .matrix button.pressed::after {
+  opacity: 1;
+  transition: none;
+}
+.live .matrix button.pressed {
+  color: #fff;
+  --glyph: white;
+  --rim: #fff6da;
+  transform: scale(0.95);
+  background: linear-gradient(#f7923e, #b43c21);
+  box-shadow:
+    0 0 8px #ffa348,
+    inset 0 2px 3px #872e14;
+}
+
+.live.training .lessonTarget:not(.pressed) {
+  z-index: 1;
+  --glyph: #ffde7c;
+  --rim: #ffd56e;
+  color: var(--gold);
+  border-color: var(--gold);
+  box-shadow:
+    0 0 0 2px #070915,
+    0 0 0 4px var(--gold),
+    0 0 16px 5px #f09a3e82;
+}
+.live .stick {
+  background: radial-gradient(circle, #0c112648 0 51%, #0c112691 52% 67%, #161b33a6 68%);
+  box-shadow:
+    inset 0 0 0 3px #0a102555,
+    inset 0 0 0 4px #fff2,
+    0 3px 9px #070a204f;
+  border: 2px solid #fff6dda8;
+  touch-action: none;
+}
+.live .stick::before,
+.live .stick::after {
+  width: 88%;
+  height: 8%;
+  background: #fff4dcbb;
+  clip-path: polygon(0 50%, 6% 0, 6% 100%, 0 50%, 100% 50%, 94% 0, 94% 100%, 100% 50%);
+}
+.live .stick .knob {
+  width: 45%;
+  height: 45%;
+  position: relative;
+  z-index: 1;
+  background: radial-gradient(circle at 42% 25%, #596580f2, #172139e0 72%);
+  color: var(--paper);
+  border: 2px solid #ffeed1e5;
+  box-shadow:
+    0 3px 6px #0a11238c,
+    inset 0 0 0 3px #0003;
+}
+.live .stick.steering .knob {
+  border-color: var(--gold);
+  box-shadow: 0 0 12px #ffbd5f88;
+}
+.live .matrix .tip {
+  font-size: clamp(11px, calc(0.235 * var(--u)), 18px);
+}
+
+.live .matrix button svg + svg,
+.live .matrix button:is(.in-range, .ultimate) svg:first-child {
+  display: none;
+}
+.live .matrix button:is(.in-range, .ultimate) svg + svg {
+  display: block;
+}
+.live .matrix button.holding::before {
+  inset: -5px;
+  background: conic-gradient(#fff2af var(--hold, 0%), transparent 0);
+}
+.live .matrix button.ultimate:not(.pressed) {
+  --glyph: #fff5ae;
+  --rim: #ffdf6a;
+  color: #fff8c4;
+  background: linear-gradient(145deg, #b8660f, #682019);
+  box-shadow:
+    0 0 12px #ffb939be,
+    inset 0 0 12px #ffda3f88;
+}
+.live .matrix .tip {
+  right: 0;
+  left: auto;
+  transform: none;
+}
+@container (aspect-ratio < 1.15) {
+  .live.solo {
+    --u: min(19.8cqw, 13.6cqh, 112px);
+    --stick: calc(2.11 * var(--u));
+  }
+  .xl .live.solo {
+    --u: min(20.65cqw, 14.6cqh, 120px);
+    --stick: calc(2.05 * var(--u));
+  }
+  .live.solo .pad {
+    left: 2%;
+    right: 2%;
+  }
+}
+
+@container (height < 450px) and (aspect-ratio >= 1.15) {
+  .live .coach:not([hidden]) {
+    left: 47%;
+    max-width: calc(88% - var(--u) * 4.72);
+    font-size: clamp(11px, 3.3cqh, 14px);
+  }
+}
+@container (width < 520px) or (height < 340px) {
+  .live .matrix button {
+    letter-spacing: 0;
+  }
+  .live .row {
+    gap: 0.12em;
+  }
+}
+@container (width < 365px) {
+  .row .charge {
+    margin-inline: 0.08em;
+  }
+  .row .charge:not(.ready) svg {
+    display: none;
+  }
+}
+@container (width < 400px) and (aspect-ratio >= 1.15), (height < 323px), (width < 265px) {
+  .live .matrix button span {
+    display: none;
+  }
+  .live .matrix button svg {
+    height: 61%;
+    width: 61%;
+    margin: 0;
+  }
+  .live .matrix button b {
+    top: 29%;
+  }
+  .live .matrix button[data-action='skill'] b {
+    top: 34%;
+  }
+}
+@container (height < 360px) or (width < 340px) {
+  .live.solo {
+    --pad: 6px;
+  }
+  .touch .clock .square {
+    width: 34px;
+  }
+}
+
+@container (height < 300px) {
+  .touch .clock .square {
+    width: 28px;
+    font-size: 16px;
+  }
+}
+
+@container (width >= 320px) and (height >= 320px) {
+  .touch .nav .square,
+  .touch .sheet > .square {
+    width: 44px;
+    font-size: 21px;
+  }
+  .touch .pick .go,
+  .touch .pick .moves,
+  .touch .pick .levels button,
+  .touch .guideTabs button,
+  .touch .pauseList button,
+  .touch .opts button,
+  .touch .home .learn .plain {
+    min-height: 44px;
+  }
+  .touch .menu .big,
+  .touch .scores .primary {
+    min-height: 48px;
+  }
+}

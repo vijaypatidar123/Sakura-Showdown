@@ -1,0 +1,52 @@
+[
+  {
+    "fight": 1,
+    "rival": "Sumi",
+    "subtitle": "Fight 1 / 5 · Easy · Moonrise",
+    "outcome": "Victory",
+    "hp": [
+      928,
+      0
+    ]
+  },
+  {
+    "fight": 2,
+    "rival": "Kaien",
+    "subtitle": "Fight 2 / 5 · Easy · Sunset",
+    "outcome": "Victory",
+    "hp": [
+      849,
+      0
+    ]
+  },
+  {
+    "fight": 3,
+    "rival": "Ayame",
+    "subtitle": "Fight 3 / 5 · Easy · Moonrise",
+    "outcome": "Victory",
+    "hp": [
+      954,
+      0
+    ]
+  },
+  {
+    "fight": 4,
+    "rival": "Raito",
+    "subtitle": "Fight 4 / 5 · Easy · Sunset",
+    "outcome": "Victory",
+    "hp": [
+      1000,
+      0
+    ]
+  },
+  {
+    "fight": 5,
+    "rival": "Daigo",
+    "subtitle": "Fight 5 / 5 · Easy · Moonrise",
+    "outcome": "Champion",
+    "hp": [
+      900,
+      0
+    ]
+  }
+]

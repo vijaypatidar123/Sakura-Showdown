@@ -1,0 +1,77 @@
+{
+  "measurements": [
+    {
+      "name": "solo-844x390",
+      "smallest": 61.4,
+      "main": 69,
+      "stick": 140
+    },
+    {
+      "name": "solo-390x844",
+      "smallest": 71.8,
+      "main": 80.7,
+      "stick": 162.9
+    },
+    {
+      "name": "solo-667x375",
+      "smallest": 57.4,
+      "main": 64.5,
+      "stick": 130.8
+    },
+    {
+      "name": "solo-375x667",
+      "smallest": 69,
+      "main": 77.6,
+      "stick": 156.7
+    },
+    {
+      "name": "solo-1024x768",
+      "smallest": 88.1,
+      "main": 99,
+      "stick": 200.8
+    },
+    {
+      "name": "solo-768x1024",
+      "smallest": 104.2,
+      "main": 117,
+      "stick": 236.3
+    },
+    {
+      "name": "practice-844x390",
+      "smallest": 61.4,
+      "main": 69,
+      "stick": 140
+    },
+    {
+      "name": "practice-390x844",
+      "smallest": 71.8,
+      "main": 80.7,
+      "stick": 162.9
+    },
+    {
+      "name": "practice-667x375",
+      "smallest": 57.4,
+      "main": 64.5,
+      "stick": 130.8
+    },
+    {
+      "name": "practice-375x667",
+      "smallest": 69,
+      "main": 77.6,
+      "stick": 156.7
+    },
+    {
+      "name": "practice-1024x768",
+      "smallest": 88.1,
+      "main": 99,
+      "stick": 200.8
+    },
+    {
+      "name": "practice-768x1024",
+      "smallest": 104.2,
+      "main": 117,
+      "stick": 236.3
+    }
+  ],
+  "failures": []
+}
